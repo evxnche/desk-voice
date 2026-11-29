@@ -51,7 +51,7 @@ def fetch_weather_soon():
 
 # The owner's time zone; must match the server's (desk-voice lib/calendar.js TZ).
 # "India": IST, UTC+5:30 all year. "UK": GMT, and BST in summer.
-TZ = "India"
+TZ = "UK"
 
 def _offset(t):
     """Seconds ahead of UTC at UTC time t. UK: BST (+1h) from 01:00 UTC on the last Sunday of March
